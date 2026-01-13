@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Reddit Deleter</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <h1>Reddit Bulk Deleter</h1>
+    <div class="status-box" id="user-status">Checking login...</div>
+    
+    <div class="controls">
+      <button id="btn-comments" class="btn primary" disabled>Delete 50 Comments</button>
+      <button id="btn-posts" class="btn secondary" disabled>Delete 50 Posts</button>
+    </div>
+
+    <div class="log-container">
+      <h3>Activity Log</h3>
+      <div id="log-output" class="log-output"></div>
+    </div>
+  </div>
+  <script src="popup.js"></script>
+</body>
+</html>
